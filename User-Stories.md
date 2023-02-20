@@ -44,17 +44,31 @@
 ## Cart
 
 ### Add games to Cart
-* As a logged in user, I want to be able to add games to my cart 
+* As a logged in user, I want to be able to add games to my cart.
 
 ### Delete games from Cartart
-* As a logged in user, I want to be able to remove games from my cart
+* As a logged in user, I want to be able to remove games from my cart.
 
 ### View Cart
-* As a logged in user, I want to be able to view current games added to the cart
+* As a logged in user, I want to be able to view current games added to the cart.
 
 ---------------------
 
 ## Library
 
 ### View games in library
-* As a logged in user, I want to be able to view games that I've purchased in my library
+* As a logged in user, I want to be able to view games that I've purchased in my library.
+
+---------------------
+
+## Reviews
+
+### View Reviews
+* I want to be able to view all the current reviews for a game.
+* As a logged in user, I want to be able to view all the reviews I've created for each game.
+
+### Create a Review
+* As a logged in user, I want to be able to create a review on a game I've purchased.
+
+### Edit and Delete Review
+* As a logged in user, I want to be able to edit or delete a review I've made on a game I've purchased.
