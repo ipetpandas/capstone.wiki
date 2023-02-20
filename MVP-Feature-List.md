@@ -11,3 +11,11 @@
 * Logged in users can remove games from the cart.
 * Logged in users can view all current games added to the cart.
 
+## 3. Library
+* Logged in users can view all purchased games in their library.
+
+## 4. Reviews
+* Logged in users can view all current reviews on a game.
+* Logged in users can view all their reviews they've left on their games.
+* Logged in users can create a review on a game they've purchased.
+* Logged in users can edit and/or delete a review they've created
