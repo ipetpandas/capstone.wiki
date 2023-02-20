@@ -51,3 +51,10 @@
 
 ### View Cart
 * As a logged in user, I want to be able to view current games added to the cart
+
+---------------------
+
+## Library
+
+### View games in library
+* As a logged in user, I want to be able to view games that I've purchased in my library
