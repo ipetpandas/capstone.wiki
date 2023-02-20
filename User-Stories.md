@@ -43,14 +43,14 @@
 
 ## Cart
 
+### View Cart
+* As a logged in user, I want to be able to view current games added to the cart.
+
 ### Add games to Cart
 * As a logged in user, I want to be able to add games to my cart.
 
-### Delete games from Cartart
+### Delete games from Cart
 * As a logged in user, I want to be able to remove games from my cart.
-
-### View Cart
-* As a logged in user, I want to be able to view current games added to the cart.
 
 ---------------------
 
