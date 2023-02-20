@@ -1,0 +1,13 @@
+# MVP Feature List
+[name] is an e-commerce application for users to shop for video games and add them to their library. Purchased games will allow users to leave reviews on those games. Users will also have the ability to add games to their wishlist.
+
+## 1. New account creation, login, logout, and guest/demo login
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in such as purchasing games, reviewing games, and wishlisting games.
+
+## 2. Cart
+* Logged in users can add games to the cart for purchase.
+* Logged in users can remove games from the cart.
+* Logged in users can view all current games added to the cart.
+
