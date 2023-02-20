@@ -12,6 +12,9 @@ TBA
 ## Home Page
 ![img](https://media.discordapp.net/attachments/1030261089168015532/1077374230305460334/image.png?width=1008&height=508)
 
+## Cart
+![img](https://media.discordapp.net/attachments/1030261089168015532/1077376643716362290/image.png?width=902&height=508)
+
 ## Library
 ![img](https://media.discordapp.net/attachments/1030261089168015532/1077374954489790555/image.png?width=1006&height=508)
 
