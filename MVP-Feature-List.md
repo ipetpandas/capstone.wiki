@@ -6,15 +6,18 @@
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in such as purchasing games, reviewing games, and wishlisting games.
 
-## 2. Cart
+## 2. Games
+All users can view games.
+
+## 3. Cart
 * Logged in users can add games to the cart for purchase.
 * Logged in users can remove games from the cart.
 * Logged in users can view all current games added to the cart.
 
-## 3. Library
+## 4. Library
 * Logged in users can view all purchased games in their library.
 
-## 4. Reviews
+## 5. Reviews
 * Logged in users can view all current reviews on a game.
 * Logged in users can view all their reviews they've left on their games.
 * Logged in users can create a review on a game they've purchased.
