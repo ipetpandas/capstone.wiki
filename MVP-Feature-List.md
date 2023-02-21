@@ -29,4 +29,4 @@
 
 # Bonus Features
 ## 5. Themes
-* Logged in users can toggle between themes on the application (dark and notDark mode)
+* Logged in users can toggle between themes on the application (dark and notDark mode).
