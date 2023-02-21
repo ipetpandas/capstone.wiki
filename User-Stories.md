@@ -50,12 +50,12 @@
 
 ### Add games to Cart
 * As a logged in user, I want to be able to add games to my cart.
-  * I would like to be able to add games from the main page that will then direct me to the `/cart`page.
+  * I would like to be able to add games from the individual game page (`/games/:id`) that will then direct me to the `/cart` page.
 
 ### Delete games from Cart
 * As a logged in user, I want to be able to remove games from my cart.
   * When I'm on the `/cart` page:
-    * I can freely remove games that I've added to my cart.
+    * I can freely remove games that I've added to my cart by clicking the remove button.
 
 ---------------------
 
@@ -83,7 +83,7 @@
 ### Edit and Delete Review
 * As a logged in user, I want to be able to edit or delete a review I've made on a game I've purchased.
   * I would like to be able to edit review details on a clearly laid out form:
-    * I would like the website to rend the review with updated info on completion of the form.
+    * I would like the website to render the review with updated info on completion of the form.
 
 ---------------------
 
