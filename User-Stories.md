@@ -72,3 +72,16 @@
 
 ### Edit and Delete Review
 * As a logged in user, I want to be able to edit or delete a review I've made on a game I've purchased.
+
+---------------------
+
+## Wishlist
+
+### View Wishlist
+* As a logged in user, I want to be able to view all games I have added to my wishlist.
+
+### Add to Wishlist
+* As a logged in user, I want to be able to add games I do not own to my wishlist.
+
+### Delete game from Wishlist
+* As a logged in user, I want to be able to remove a game from my wishlist.
