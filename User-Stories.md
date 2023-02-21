@@ -45,12 +45,17 @@
 
 ### View Cart
 * As a logged in user, I want to be able to view current games added to the cart.
+  * When I'm on the `/cart` page:
+    * I can view all my cart games that I've added.
 
 ### Add games to Cart
 * As a logged in user, I want to be able to add games to my cart.
+  * I would like to be able to add games from the main page that will then direct me to the `/cart`page.
 
 ### Delete games from Cart
 * As a logged in user, I want to be able to remove games from my cart.
+  * When I'm on the `/cart` page:
+    * I can freely remove games that I've added to my cart.
 
 ---------------------
 
@@ -58,6 +63,8 @@
 
 ### View games in library
 * As a logged in user, I want to be able to view games that I've purchased in my library.
+  * When I'm on the `/library` page:
+    * I can view all games that I've purchased.
 
 ---------------------
 
