@@ -7,7 +7,7 @@
 * Users can't use certain features without logging in such as purchasing games, reviewing games, and wishlisting games.
 
 ## 2. Games
-All users can view games.
+* All users can view games.
 
 ## 3. Cart
 * Logged in users can add games to the cart for purchase.
