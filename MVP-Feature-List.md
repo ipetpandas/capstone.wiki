@@ -33,3 +33,6 @@
 # Bonus Features
 ## 5. Themes
 * Logged in users can toggle between themes on the application (dark and notDark mode).
+
+## 6. Search
+* Logged in users can search through games.
