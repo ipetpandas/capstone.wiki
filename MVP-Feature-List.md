@@ -26,3 +26,7 @@
 * Logged in users can add games to their wishlist.
 * Logged in users can view their wishlisted games.
 * Logged in users can remove games from their wishlist.
+
+# Bonus Features
+## 5. Themes
+* Logged in users can toggle between themes on the application.
