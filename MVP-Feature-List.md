@@ -19,3 +19,10 @@
 * Logged in users can view all their reviews they've left on their games.
 * Logged in users can create a review on a game they've purchased.
 * Logged in users can edit and/or delete a review they've created
+
+# Future Features
+
+## 4. Wishlist
+* Logged in users can add games to their wishlist.
+* Logged in users can view their wishlisted games.
+* Logged in users can remove games from their wishlist.
