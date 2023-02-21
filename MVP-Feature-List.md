@@ -25,14 +25,14 @@
 
 # Future Features
 
-## 4. Wishlist
+## 6. Wishlist
 * Logged in users can add games to their wishlist.
 * Logged in users can view their wishlisted games.
 * Logged in users can remove games from their wishlist.
 
 # Bonus Features
-## 5. Themes
+## 7. Themes
 * Logged in users can toggle between themes on the application (dark and notDark mode).
 
-## 6. Search
+## 8. Search
 * Logged in users can search through games.
