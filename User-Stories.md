@@ -72,13 +72,18 @@
 
 ### View Reviews
 * I want to be able to view all the current reviews for a game.
+  * When I'm on the `/games/:id` page:
+    * I can see all the reviews left for that particular game.
 * As a logged in user, I want to be able to view all the reviews I've created for each game.
 
 ### Create a Review
 * As a logged in user, I want to be able to create a review on a game I've purchased.
+  * I would like to be able to enter review details on a clearly laid out form.
 
 ### Edit and Delete Review
 * As a logged in user, I want to be able to edit or delete a review I've made on a game I've purchased.
+  * I would like to be able to edit review details on a clearly laid out form:
+    * I would like the website to rend the review with updated info on completion of the form.
 
 ---------------------
 
