@@ -97,3 +97,12 @@
 
 ### Delete game from Wishlist
 * As a logged in user, I want to be able to remove a game from my wishlist.
+
+---------------------
+
+## Games
+
+### View Games
+* I want to be able to view all games available.
+  * When I'm on the `/` page:
+    * I can view all games.
